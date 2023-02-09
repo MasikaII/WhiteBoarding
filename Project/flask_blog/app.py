@@ -5,6 +5,8 @@ from forms import RegistrationForm, LoginForm
 app = Flask(__name__)
 from flask_sqlalchemy import SQLAlchemy
 
+import utils.transport
+import utils.session
 app.config['SECRET_KEY'] = '8e6e5b2112fd71b3d9c49994c6ad2be3'
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqllite:///site.db'
 db = SQLAlchemy(app)
